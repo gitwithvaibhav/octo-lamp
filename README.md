@@ -351,8 +351,4 @@ octo-lamp/
 - **Duplicated core.** `core.js` exists twice and must be edited in both places.
 - **Direct-browser mode** is limited by provider CORS policies.
 
----
 
-## License
-
-No license is specified in the source. Add one before publishing.
